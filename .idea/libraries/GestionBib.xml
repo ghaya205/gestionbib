@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="GestionBib">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/GestionBib.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
